@@ -3,7 +3,7 @@ Pod::Spec.new do |s|
     s.version      = '1.0.0'
     s.summary      = 'An easy way to use SPKit'
     s.homepage     = 'https://github.com/JOWOSDK/SPKit'
-    s.license      = 'MIT'
+    s.license = { :type => 'MIT' }
     s.authors      = {'sp' => '1664902286@qq.com'}
     s.platform     = :ios, '13.0'
     s.source       = {:git => 'https://github.com/JOWOSDK/SPKit.git', :tag => s.version}
